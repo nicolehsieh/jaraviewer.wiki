@@ -8,4 +8,6 @@ Kyle actually pointed me towards this one. Looks really nice and neat, and seems
 
 I will update this page as I continue looking throughout today. For now though I think these two are our best bet (as they are the only widely-used ones that I've found that have interactive graphs).
 
+**Plotly.js for Python:** https://plot.ly/python/offline/
+
 **Plotly.js:** https://plot.ly/javascript/getting-started/
