@@ -29,3 +29,81 @@
         </TD> 
     </TR> 
 </TABLE>
+
+<TABLE  CELLPADDING=2>
+    <TR> 
+        <TH COLSPAN=2>Week 7: May 17</TH>     
+    </TR> 
+    <TR> 
+        <TD>HongLu Xu</TD> 
+        <TD>Fill in...</TD> 
+    </TR> 
+    <TR> 
+        <TD>James Vargas-Witherell</TD> 
+        <TD>Fill in...</TD> 
+    </TR> 
+    <TR> 
+        <TD>Kyle Sammons</TD> 
+        <TD>Fill in...</TD> 
+    </TR> 
+    <TR> 
+        <TD>Lei Li</TD> 
+        <TD>Fill in...</TD> 
+    </TR> 
+    <TR> 
+        <TD>Nicole Hsieh</TD> 
+        <TD>Fill in...</TD> 
+    </TR> 
+</TABLE>
+
+<TABLE  CELLPADDING=2>
+    <TR> 
+        <TH COLSPAN=2>Week 8: May 24</TH>     
+    </TR> 
+    <TR> 
+        <TD>HongLu Xu</TD> 
+        <TD>Fill in...</TD> 
+    </TR> 
+    <TR> 
+        <TD>James Vargas-Witherell</TD> 
+        <TD>Fill in...</TD> 
+    </TR> 
+    <TR> 
+        <TD>Kyle Sammons</TD> 
+        <TD>Fill in...</TD> 
+    </TR> 
+    <TR> 
+        <TD>Lei Li</TD> 
+        <TD>Fill in...</TD> 
+    </TR> 
+    <TR> 
+        <TD>Nicole Hsieh</TD> 
+        <TD>Fill in...</TD> 
+    </TR> 
+</TABLE>
+
+<TABLE  CELLPADDING=2>
+    <TR> 
+        <TH COLSPAN=2>Week 9: May 31</TH>     
+    </TR> 
+    <TR> 
+        <TD>HongLu Xu</TD> 
+        <TD>Fill in...</TD> 
+    </TR> 
+    <TR> 
+        <TD>James Vargas-Witherell</TD> 
+        <TD>Fill in...</TD> 
+    </TR> 
+    <TR> 
+        <TD>Kyle Sammons</TD> 
+        <TD>Fill in...</TD> 
+    </TR> 
+    <TR> 
+        <TD>Lei Li</TD> 
+        <TD>Fill in...</TD> 
+    </TR> 
+    <TR> 
+        <TD>Nicole Hsieh</TD> 
+        <TD>Fill in...</TD> 
+    </TR> 
+</TABLE>
