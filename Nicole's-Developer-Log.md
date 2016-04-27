@@ -2,21 +2,20 @@
     <TR> 
         <TH ROWSPAN=5>Week 5</TH> 
         <TD>4/25/2016</TD> 
-        <TD>Research Flask/Python. 
-            <br>Basic layout (home.html & theme.css) setup, uploaded to git. However, there are a few bugs to fit. Main issue is that dateRange is not posting when user hit submit on home.html. 
+        <TD> - Research Flask/Python. 
+            <br> - Basic layout (home.html & theme.css) setup, uploaded to git. However, there are a few bugs to fit. Main issue is that dateRange is not posting when user hit submit on home.html
+            <br> -  Worked with Hong Lu on fixing dateRange, tbc.
         </TD> 
     </TR> 
     <TR> 
         <TD>4/26/2016</TD> 
-        <TD>Group meeting: 
-            <br> - Talked about updates, expectations, etc. (on Google Docs) 
-            <br>
-            <br> Removed unnecessary date ranges on dropdown (7/30 days and this/last month).
+        <TD> - Group meeting: Talked about updates, expectations, etc. (on Google Docs) 
+            <br> - Removed unnecessary date ranges on dropdown (7/30 days and this/last month).
         </TD> 
     </TR> 
     <TR> 
         <TD>4/27/2016</TD> 
-        <TD>Individual Meeting: <br> - Discussed what main page layout should be for now, and long term goals. Minimum framework due next Tuesday (May 3rd). <br>
+        <TD> - Individual Meeting: Discussed what main page layout should be for now, and long term goals. Minimum framework due next Tuesday (May 3rd). <br>
 
         </TD> 
     </TR> 
