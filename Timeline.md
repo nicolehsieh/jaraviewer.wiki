@@ -51,7 +51,7 @@
     </TR> 
     <TR> 
         <TD><b>Nicole Hsieh</b></TD> 
-        <TD>Fill in...</TD> 
+        <TD>Add preset profiles. </TD> 
     </TR> 
 </TABLE>
 <br>
@@ -77,7 +77,7 @@
     </TR> 
     <TR> 
         <TD><b>Nicole Hsieh</b></TD> 
-        <TD>Fill in...</TD> 
+        <TD>Integrate with the rest of the system, testings</TD> 
     </TR> 
 </TABLE>
 <br>
@@ -103,6 +103,6 @@
     </TR> 
     <TR> 
         <TD><b>Nicole Hsieh</b></TD> 
-        <TD>Fill in...</TD> 
+        <TD>Continue testings, and finalize developer documentations.</TD> 
     </TR>  
 </TABLE>
