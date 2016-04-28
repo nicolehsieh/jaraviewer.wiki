@@ -12,7 +12,9 @@
     </TR> 
     <TR> 
         <TD><b>Kyle Sammons</b></TD> 
-        <TD>Fill in...</TD> 
+        <TD><br>Remove hardcoded test case and replace it with basic directory traversal. 
+            <br>Investigate more secure way to sign into an email account.
+        </TD> 
     </TR> 
     <TR> 
         <TD><b>Lei Li</b></TD> 
@@ -43,7 +45,7 @@
     </TR> 
     <TR> 
         <TD><b>Kyle Sammons</b></TD> 
-        <TD>Fill in...</TD> 
+        <TD>Add in settings file, along with multiple alarm types</TD> 
     </TR> 
     <TR> 
         <TD><b>Lei Li</b></TD> 
@@ -69,7 +71,10 @@
     </TR> 
     <TR> 
         <TD><b>Kyle Sammons</b></TD> 
-        <TD>Fill in...</TD> 
+        <TD><br> Get the program to perform its scans at a certain time of day (e.g. 12 AM) 
+            <br> Integrate with the rest of the system where necessary/wanted. 
+            <br> Create test cases
+       </TD> 
     </TR> 
     <TR> 
         <TD><b>Lei Li</b></TD> 
@@ -95,7 +100,7 @@
     </TR> 
     <TR> 
         <TD><b>Kyle Sammons</b></TD> 
-        <TD>Fill in...</TD> 
+        <TD>Finish test cases, attempt live test on server.</TD> 
     </TR> 
     <TR> 
         <TD><b>Lei Li</b></TD> 
