@@ -2,9 +2,12 @@
     <TR> 
         <TH ROWSPAN=5>Week 5</TH> 
         <TD>4/25/2016</TD> 
-        <TD> - Research Flask/Python. 
-            <br> - Basic layout (home.html & theme.css) setup, uploaded to git. However, there are a few bugs to fit. Main issue is that dateRange is not posting when user hit submit on home.html
-            <br> -  Worked with Hong Lu on fixing dateRange, tbc.
+        <TD>Research Flask/Python. 
+            <br>Basic layout (home.html & theme.css) setup, uploaded to git. However, there are a few bugs to fit. Main issue is that dateRange is not posting when user hit submit on home.html
+            <br>Worked with Hong Lu on fixing dateRange, tbc.
+            <br>Decision:
+            <br>- I decided to use Bootstrap because it is a free and open-source front-end library. In addition, Bootstrap has many documentation with examples and demo online, which makes it easier for someone new like me to learn. 
+
         </TD> 
     </TR> 
     <TR> 
