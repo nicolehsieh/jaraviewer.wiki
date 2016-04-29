@@ -19,12 +19,13 @@
     <TR> 
         <TD>4/27/2016</TD> 
         <TD> - Individual Meeting: Discussed what main page layout should be for now, and long term goals. Minimum framework due next Tuesday (May 3rd). <br>
-
         </TD> 
     </TR> 
     <TR> 
         <TD>4/28/2016</TD> 
-        <TD>D</TD> 
+        <TD>Revised layout. (index.html & stylesheet.css) <br>Tested radio button/checkbox with free icons on local port, running fine for now. <br> Note to self: Need to work on daterangepicker.
+
+        </TD> 
     </TR> 
     <TR> 
         <TD>4/29/2016</TD> 
