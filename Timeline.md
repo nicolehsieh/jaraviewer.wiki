@@ -100,7 +100,7 @@
     </TR> 
     <TR> 
         <TD><b>James Vargas-Witherell</b></TD> 
-        <TD>Testing and improve the code</TD> 
+        <TD>ill in...</TD> 
     </TR> 
     <TR> 
         <TD><b>Kyle Sammons</b></TD> 
@@ -108,7 +108,7 @@
     </TR> 
     <TR> 
         <TD><b>Lei Li</b></TD> 
-        <TD>Fill in...</TD> 
+        <TD>Testing and improve the code</TD> 
     </TR> 
     <TR> 
         <TD><b>Nicole Hsieh</b></TD> 
