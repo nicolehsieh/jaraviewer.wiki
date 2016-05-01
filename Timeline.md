@@ -18,8 +18,8 @@
     </TR> 
     <TR> 
         <TD><b>Lei Li</b></TD> 
-        <TD><br>1.create a prototype of the "arrange data" class, and test it in Honglu Xu's "back_end" file.
-            <br>2. read and study the code from "behavioranalysis.py" and "loadbehavior.py"
+        <TD><br>1.create a prototype of the "arrange data" class, and test it in Honglu Xu's "back_end" file.<br>
+            <br>2.read and study the code from "behavioranalysis.py" and "loadbehavior.py"
         </TD> 
     </TR> 
     <TR> 
