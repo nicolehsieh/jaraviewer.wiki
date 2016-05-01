@@ -4,7 +4,7 @@
     </TR> 
     <TR> 
         <TD><b>HongLu Xu</b></TD> 
-        <TD>Build a back-end frame for other teammates. Test files for reload data</TD> 
+        <TD>Build a back-end frame for other teammates. Test files for loading data</TD> 
     </TR> 
     <TR> 
         <TD><b>James Vargas-Witherell</b></TD> 
@@ -39,7 +39,7 @@
     </TR> 
     <TR> 
         <TD><b>HongLu Xu</b></TD> 
-        <TD>Fill in...</TD> 
+        <TD>Try to import jaratoolbox on the server for loading data. Communicate with front-end and plot module teammates to fix the back-end frame</TD> 
     </TR> 
     <TR> 
         <TD><b>James Vargas-Witherell</b></TD> 
@@ -67,7 +67,7 @@
     </TR> 
         <TR> 
         <TD><b>HongLu Xu</b></TD> 
-        <TD>Fill in...</TD> 
+        <TD>Finish loading data function, fix any bugs for both back-end frame and loading data module.</TD> 
     </TR> 
     <TR> 
         <TD><b>James Vargas-Witherell</b></TD> 
@@ -96,7 +96,7 @@
     </TR> 
         <TR> 
         <TD><b>HongLu Xu</b></TD> 
-        <TD>Fill in...</TD> 
+        <TD>Test for bugs and prepare to load everything on server.</TD> 
     </TR> 
     <TR> 
         <TD><b>James Vargas-Witherell</b></TD> 
