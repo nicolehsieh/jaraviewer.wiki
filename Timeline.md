@@ -51,7 +51,9 @@
     </TR> 
     <TR> 
         <TD><b>Lei Li</b></TD> 
-        <TD>Fill in...</TD> 
+        <TD>keep studying and reading the code from jaratoolbox and
+            communicate with James to discuss how to implement the returning data array
+        </TD> 
     </TR> 
     <TR> 
         <TD><b>Nicole Hsieh</b></TD> 
