@@ -18,7 +18,7 @@
     </TR> 
     <TR> 
         <TD><b>Lei Li</b></TD> 
-        <TD><br>1.create a prototype of the "arrange data" class, and test it in Honglu Xu's "back_end" file.<br>
+        <TD><br>1.create a prototype of the "arrange data" module, and test it in Honglu Xu's "back_end" file.<br>
             <br>2.read and study the code from "behavioranalysis.py" and "loadbehavior.py"
         </TD> 
     </TR> 
@@ -82,7 +82,7 @@
     </TR> 
     <TR> 
         <TD><b>Lei Li</b></TD> 
-        <TD>Fill in...</TD> 
+        <TD>finish the array data module implement and debug</TD> 
     </TR> 
     <TR> 
         <TD><b>Nicole Hsieh</b></TD> 
@@ -100,7 +100,7 @@
     </TR> 
     <TR> 
         <TD><b>James Vargas-Witherell</b></TD> 
-        <TD>Fill in...</TD> 
+        <TD>Testing and improve the code</TD> 
     </TR> 
     <TR> 
         <TD><b>Kyle Sammons</b></TD> 
