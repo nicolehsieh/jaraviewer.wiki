@@ -8,7 +8,7 @@
     </TR> 
     <TR> 
         <TD><b>James Vargas-Witherell</b></TD> 
-        <TD>Fill in...</TD> 
+        <TD>Finish research/ Begin work on prototype</TD> 
     </TR> 
     <TR> 
         <TD><b>Kyle Sammons</b></TD> 
@@ -43,7 +43,7 @@
     </TR> 
     <TR> 
         <TD><b>James Vargas-Witherell</b></TD> 
-        <TD>Fill in...</TD> 
+        <TD> Working prototype graphing module + first draft of documentation</TD> 
     </TR> 
     <TR> 
         <TD><b>Kyle Sammons</b></TD> 
@@ -71,7 +71,7 @@
     </TR> 
     <TR> 
         <TD><b>James Vargas-Witherell</b></TD> 
-        <TD>Fill in...</TD> 
+        <TD> Secondary draft of documentation + changes made to graphing module to match feedback</TD> 
     </TR> 
     <TR> 
         <TD><b>Kyle Sammons</b></TD> 
@@ -100,7 +100,7 @@
     </TR> 
     <TR> 
         <TD><b>James Vargas-Witherell</b></TD> 
-        <TD>ill in...</TD> 
+        <TD>Finalize graphing module</TD> 
     </TR> 
     <TR> 
         <TD><b>Kyle Sammons</b></TD> 
