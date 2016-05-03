@@ -1,6 +1,6 @@
 <TABLE  CELLPADDING=2>
     <TR> 
-        <TH ROWSPAN=5>Week 5</TH> 
+        <TH ROWSPAN=4>Week 5</TH> 
         <TD>4/25/2016</TD> 
         <TD>Research Flask/Python. 
             <br>Basic layout (home.html & theme.css) setup, uploaded to git. However, there are a few bugs to fit. Main issue is that dateRange is not posting when user hit submit on home.html
@@ -27,21 +27,28 @@
 
         </TD> 
     </TR> 
-    <TR> 
-        <TD>4/29/2016</TD> 
-        <TD>E</TD> 
-    </TR> 
 </TABLE>
 
 <TABLE  CELLPADDING=2>
     <TR> 
         <TH ROWSPAN=5>Week 6</TH> 
         <TD>5/2/2016</TD> 
-        <TD>A</TD> 
+        <TD>Revised date range format to MM/DD/YYYY<BR>
+        <BR>Date Range 1: 
+        <BR>- Today: auto selected, 0 click
+        <BR>- Yesterday 2 clicks
+        <BR>- Custom: 1 click to open, 1 click for start date, 1 click for end date, 1 click for Apply.
+        <BR>
+        <BR>Date Range 2: 
+        <BR>- Today: 1 click
+        <BR>- Yesterday: 1 click
+        <BR>- Custom: 1 click to open, 1 click for start date, 1 click for end date, 1 click for Apply.
+
+        </TD> 
     </TR> 
     <TR> 
         <TD>5/3/2016</TD> 
-        <TD>Revised date range format</TD> 
+        <TD>Meeting</TD> 
     </TR> 
     <TR> 
         <TD>5/4/2016</TD> 
